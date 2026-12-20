@@ -1,8 +1,8 @@
 # One Packet, One Genius Upgrade
 
 ![make.fun](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040.svg)
-![submissions](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/submissions.svg)
-![score](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/score.svg)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/rayarvan77/noodle-upgrade-1220/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/rayarvan77/noodle-upgrade-1220/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
 
 Entry for the bounty at [make.fun](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040).
 
